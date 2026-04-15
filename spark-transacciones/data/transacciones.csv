@@ -1,0 +1,10 @@
+﻿fecha,region,tipo_transaccion,monto
+2021-01-05,Norte,venta,1000.50
+2021-01-07,Centro,compra,250.00
+2021-01-10,Sur,venta,300.00
+2021-01-12,Norte,compra,450.25
+2021-01-15,Centro,venta,700.00
+2021-01-18,Sur,compra,120.75
+2021-01-21,Norte,venta,80.00
+2021-01-24,Centro,compra,900.10
+2021-01-29,Sur,venta,510.00
